@@ -109,5 +109,9 @@ void FMyHttpSpecTest::Define()
 
 		});
 
+		Describe("Successful POST method", [this]() {
+			// ...
+		});
+
 	});
 }
