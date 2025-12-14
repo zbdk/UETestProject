@@ -60,7 +60,7 @@ void FMyHttpSpecTest::Define()
 						OnDone.Execute();
 						if (!TestTrue(TEXT("bSuccess"), bSuccess))
 							return;
-						if (!TestEqual(TEXT("ResponseCode"), HttpResponse->GetResponseCode(), 404))
+						if (!TestEqual(TEXT("ResponseCode"), HttpResponse->GetResponseCode(), 200))
 							return;
 					}
 				);
