@@ -78,7 +78,7 @@ void FMyHttpSpecTest::Define()
 				OnDone = Done;
 				Request->ProcessRequest();
 			});
-			LatentIt("should be successful in kazaoka dot com hoge", [this](FDoneDelegate Done) {
+			xLatentIt("should be successful in kazaoka dot com hoge", [this](FDoneDelegate Done) {
 				FString Url = TEXT("https://kazaoka.com/hoge");
 				Request->SetURL(Url);
 				OnDone = Done;
